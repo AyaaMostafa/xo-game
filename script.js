@@ -18,3 +18,7 @@ function handleCellClick(event) {
 cells.forEach(cell => {
     cell.addEventListener("click", handleCellClick);
 });
+function switchPlayer() {
+    currentPlayer = currentPlayer === "X" ? "O" : "X";
+    statusText.textContent = `Player ${currentPlayer}'s turn`;
+}
