@@ -21,3 +21,22 @@ h1 {
     font-size: 36px;
     color: #333;
 }
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.cell {
+    background-color: white;
+    border: 2px solid #6c63ff;
+    border-radius: 10px;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
